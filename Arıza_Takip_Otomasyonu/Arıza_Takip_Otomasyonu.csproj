@@ -1,0 +1,239 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{0CA646AA-9C1A-479E-BFA6-7C4BD824C2DF}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Arıza_Takip_Otomasyonu</RootNamespace>
+    <AssemblyName>Arıza_Takip_Otomasyonu</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <TargetFrameworkProfile>Client</TargetFrameworkProfile>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Messaging" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="arıza_tespit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="arıza_tespit.Designer.cs">
+      <DependentUpon>arıza_tespit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="bloke_kaldır.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="bloke_kaldır.Designer.cs">
+      <DependentUpon>bloke_kaldır.cs</DependentUpon>
+    </Compile>
+    <Compile Include="cikis_islem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="cikis_islem.Designer.cs">
+      <DependentUpon>cikis_islem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="düzenle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="düzenle.Designer.cs">
+      <DependentUpon>düzenle.cs</DependentUpon>
+    </Compile>
+    <Compile Include="giris.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="giris.Designer.cs">
+      <DependentUpon>giris.cs</DependentUpon>
+    </Compile>
+    <Compile Include="kayıt.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="kayıt.Designer.cs">
+      <DependentUpon>kayıt.cs</DependentUpon>
+    </Compile>
+    <Compile Include="onay.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="onay.Designer.cs">
+      <DependentUpon>onay.cs</DependentUpon>
+    </Compile>
+    <Compile Include="marka.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="marka.Designer.cs">
+      <DependentUpon>marka.cs</DependentUpon>
+    </Compile>
+    <Compile Include="odeme_onay.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="odeme_onay.Designer.cs">
+      <DependentUpon>odeme_onay.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Temel_İşlemler\metotlar.cs" />
+    <Compile Include="mus_gun.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="mus_gun.Designer.cs">
+      <DependentUpon>mus_gun.cs</DependentUpon>
+    </Compile>
+    <Compile Include="per_gun.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="per_gun.Designer.cs">
+      <DependentUpon>per_gun.cs</DependentUpon>
+    </Compile>
+    <Compile Include="per_kayıt.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="per_kayıt.Designer.cs">
+      <DependentUpon>per_kayıt.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="reset_pass.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="reset_pass.Designer.cs">
+      <DependentUpon>reset_pass.cs</DependentUpon>
+    </Compile>
+    <Compile Include="sifre_olustur.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="sifre_olustur.Designer.cs">
+      <DependentUpon>sifre_olustur.cs</DependentUpon>
+    </Compile>
+    <Compile Include="takip.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="takip.Designer.cs">
+      <DependentUpon>takip.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Temel_İşlemler\veritabani.cs" />
+    <EmbeddedResource Include="arıza_tespit.resx">
+      <DependentUpon>arıza_tespit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="bloke_kaldır.resx">
+      <DependentUpon>bloke_kaldır.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cikis_islem.resx">
+      <DependentUpon>cikis_islem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="düzenle.resx">
+      <DependentUpon>düzenle.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="giris.resx">
+      <DependentUpon>giris.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="giris.tr-TR.resx">
+      <DependentUpon>giris.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="kayıt.resx">
+      <DependentUpon>kayıt.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="onay.resx">
+      <DependentUpon>onay.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="marka.resx">
+      <DependentUpon>marka.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="mus_gun.resx">
+      <DependentUpon>mus_gun.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="odeme_onay.resx">
+      <DependentUpon>odeme_onay.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="per_gun.resx">
+      <DependentUpon>per_gun.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="per_kayıt.resx">
+      <DependentUpon>per_kayıt.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="reset_pass.resx">
+      <DependentUpon>reset_pass.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="sifre_olustur.resx">
+      <DependentUpon>sifre_olustur.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="takip.resx">
+      <DependentUpon>takip.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pass.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\btn_giris.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\guncelle.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\musterikayit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\imagesCAEP2B41.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\delete.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
